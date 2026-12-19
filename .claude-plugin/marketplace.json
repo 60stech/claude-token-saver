@@ -1,0 +1,1 @@
+{"name":"60stech","owner":{"name":"60s Tech","url":"https://60stech.it"},"plugins":[{"description":"Status line dashboard: model, context %, 5-hour and 7-day plan %, resets and routing advice.","name":"claude-token-saver","source":"./","version":"0.1.0"}]}
